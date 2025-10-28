@@ -1,0 +1,5 @@
+com\example\repository\ImageRecordRepository.class
+com\example\entity\ImageRecord.class
+com\example\service\OCRService.class
+com\example\OCR_from_image\OcrFromImageApplication.class
+com\example\controller\OCRController.class
